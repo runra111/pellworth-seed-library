@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "networks": {
+    "pellworth_seed_library": {
+      "tansy_quay_seed_library": "https://runra111.github.io/tansy-quay-seed-library/tansy_quay_seed_library",
+      "orrin_fell_seed_library": "https://runra111.github.io/orrin-fell-seed-library/orrin_fell_seed_library"
+    }
+  }
+}
